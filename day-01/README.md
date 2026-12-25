@@ -1,10 +1,10 @@
 # Day 1: How a language model works
 
-What I built: ...
+What I built: A Python script that splits the college handbook into tokens and predicts the next word.
 
-What it printed: ...
+What it printed: 8 documents, 488 tokens, 213 different tokens. Starting with "the": the end semester exam . the end semester
 
-What I learned: ...
+What I learned: A language model predicts the next token from what came before. Starting with "library" gave: library the end semester exam . the end
 
 ![output](output_day1.png)
 
